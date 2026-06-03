@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Diensten van Akaareno: complete renovatie, kantoorruimtes, huisdesign, marmer, tuin, schilderwerk, vloerverwarming, loodgieterswerk en zakelijke interieurs."
+    />
+    <title>Diensten | Akaareno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Marcellus&family=Montserrat:wght@500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <header class="site-header" id="top">
+      <nav class="navbar container">
+        <div class="nav-start">
+          <a href="index.html" class="logo" aria-label="Akaareno homepage">
+            <div class="logo-mark">
+              <img
+                src="ChatGPT Image 2 jun 2026, 11_45_30.png"
+                alt="Akaareno logo"
+              />
+            </div>
+            <span class="logo-text">AKAARENO</span>
+          </a>
+          <div class="language-selector">
+            <button
+              id="languageToggle"
+              class="language-toggle"
+              type="button"
+              aria-label="Taal kiezen"
+              aria-expanded="false"
+              aria-controls="languageMenu"
+            >
+              <img id="languageFlag" src="nlflag.svg" alt="Nederlands" />
+            </button>
+            <div id="languageMenu" class="language-menu" role="menu" aria-label="Taal kiezen">
+              <button type="button" class="language-option" data-lang="nl" role="menuitem">
+                <img src="nlflag.svg" alt="" />
+                <span>Nederlands</span>
+              </button>
+              <button type="button" class="language-option" data-lang="en" role="menuitem">
+                <img src="uk.svg" alt="" />
+                <span>English</span>
+              </button>
+              <button type="button" class="language-option" data-lang="fr" role="menuitem">
+                <img src="fransflag.jpg" alt="" />
+                <span>Français</span>
+              </button>
+              <button type="button" class="language-option" data-lang="de" role="menuitem">
+                <img src="duitsflag.svg" alt="" />
+                <span>Deutsch</span>
+              </button>
+              <button type="button" class="language-option" data-lang="ar" role="menuitem">
+                <img src="arabische taal.png" alt="" />
+                <span>العربية</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <button
+          class="menu-toggle"
+          aria-label="Menu openen"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li>
+            <a href="informatie.html" data-i18n="nav.informatie">Informatie</a>
+          </li>
+          <li>
+            <a href="diensten.html" class="active" data-i18n="nav.diensten"
+              >Diensten</a
+            >
+          </li>
+          <li><a href="over-ons.html" data-i18n="nav.overOns">Over ons</a></li>
+          <li>
+            <a href="contact.html" class="nav-cta" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero services-hero">
+        <div class="hero-overlay"></div>
+        <div class="container page-hero-content reveal">
+          <p class="eyebrow" data-i18n="diensten.hero.eyebrow">Diensten</p>
+          <h1 data-i18n="diensten.hero.title">
+            Woningen, kantoorruimtes en zakelijke interieurs professioneel
+            afgewerkt.
+          </h1>
+          <p data-i18n="diensten.hero.text">
+            Van renovatie tot marmer, van schilderwerk tot vloerverwarming:
+            Akaareno werkt met specialisten per vakgebied.
+          </p>
+        </div>
+      </section>
+
+      <section class="section container service-detail-grid">
+        <article class="detail-card reveal wide-card">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80"
+            alt="Moderne kantoorruimte"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.office.title">Kantoorruimtes</h2>
+            <p data-i18n="diensten.cards.office.text">
+              Kantoorruimtes vragen om meer dan alleen een lik verf. Denk aan
+              nette werkplekken, ontvangstruimtes, pantry’s, sanitaire ruimtes,
+              schilderwerk, vloerafwerking en een uitstraling die past bij uw
+              bedrijf.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+            alt="Complete woningrenovatie"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.home.title">Complete woningen</h2>
+            <p data-i18n="diensten.cards.home.text">
+              Wij pakken bestaande woningen in het geheel aan: indeling,
+              uitstraling, praktische verbeteringen en verzorgde afwerking.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
+            alt="Modern interieurdesign"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.design.title">
+              Huisdesign & renovatie
+            </h2>
+            <p data-i18n="diensten.cards.design.text">
+              Een frisse uitstraling voor uw woning met strakke keuzes in
+              materiaal, kleur, indeling en afwerking.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80"
+            alt="Luxe marmer en interieurafwerking"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.marble.title">
+              Marmer & luxe afwerking
+            </h2>
+            <p data-i18n="diensten.cards.marble.text">
+              Voor een hogere uitstraling werken wij met rustige kleuren,
+              strakke lijnen en materialen die direct klasse geven.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=900&q=80"
+            alt="Tuin en buitenruimte"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.garden.title">Tuin & buitenruimte</h2>
+            <p data-i18n="diensten.cards.garden.text">
+              Wij helpen met het verbeteren, vernieuwen en strak maken van
+              tuinen en buitenruimtes rondom uw woning of bedrijf.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80"
+            alt="Professioneel schilderwerk"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.paint.title">Schilderwerk</h2>
+            <p data-i18n="diensten.cards.paint.text">
+              Schilderwerk bepaalt voor een groot deel hoe schoon, rustig en
+              professioneel een ruimte aanvoelt. Daarom krijgt dit onderdeel
+              aparte aandacht.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80"
+            alt="Technische installatie en vloerverwarming"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.heating.title">
+              Vloerverwarming & loodgieterswerk
+            </h2>
+            <p data-i18n="diensten.cards.heating.text">
+              Voor technisch werk schakelen wij mensen in die precies weten wat
+              veilig, netjes en duurzaam uitgevoerd moet worden.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card reveal wide-card">
+          <img
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80"
+            alt="Restaurant interieur renovatie"
+          />
+          <div>
+            <h2 data-i18n="diensten.cards.commercial.title">
+              Kapperszaken, restaurants en andere bedrijfsruimtes
+            </h2>
+            <p data-i18n="diensten.cards.commercial.text">
+              Ook commerciële ruimtes vallen binnen onze werkzaamheden. Denk aan
+              restaurants, kapperszaken en andere interieurs waar uitstraling,
+              looproute en praktische indeling samen moeten kloppen.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section container work-locations-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="diensten.locations.eyebrow">
+            Waar werken wij?
+          </p>
+          <h2 data-i18n="diensten.locations.title">
+            Niet alleen woningen, ook zakelijke ruimtes.
+          </h2>
+          <p data-i18n="diensten.locations.text">
+            Akaareno werkt voor bestaande ruimtes die professioneler, strakker
+            of praktischer moeten worden. Dat kan thuis zijn, maar net zo goed
+            in een zaak waar klanten dagelijks binnenkomen.
+          </p>
+        </div>
+        <div class="work-locations-grid reveal">
+          <div class="work-location-card">
+            <span>01</span>
+            <strong data-i18n="diensten.locations.home">Huizen</strong>
+          </div>
+          <div class="work-location-card">
+            <span>02</span>
+            <strong data-i18n="diensten.locations.office"
+              >Kantoorruimtes</strong
+            >
+          </div>
+          <div class="work-location-card">
+            <span>03</span>
+            <strong data-i18n="diensten.locations.restaurants"
+              >Restaurants</strong
+            >
+          </div>
+          <div class="work-location-card">
+            <span>04</span>
+            <strong data-i18n="diensten.locations.barbershops"
+              >Barbershops</strong
+            >
+          </div>
+          <div class="work-location-card">
+            <span>05</span>
+            <strong data-i18n="diensten.locations.cafes">Cafeetjes</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container feature-panel reveal">
+          <div>
+            <p class="eyebrow" data-i18n="diensten.feature.eyebrow">
+              Onze grens
+            </p>
+            <h2 data-i18n="diensten.feature.title">
+              Veel kan, maar niet alles.
+            </h2>
+            <p data-i18n="diensten.feature.text">
+              Akaareno werkt niet aan woningen die nog geen muren hebben en nog
+              volledig vanaf een lege ruwbouwfase opgebouwd moeten worden. Wij
+              focussen op bestaande panden, renovaties, afwerkingen en ruimtes
+              die professioneel aangepakt moeten worden.
+            </p>
+          </div>
+          <a
+            href="contact.html"
+            class="btn btn-primary"
+            data-i18n="diensten.feature.button"
+            >Vraag een kennismaking aan</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo">Akaareno</a>
+          <p data-i18n="footer.brandText">
+            Aannemersbedrijf voor renovatie, afwerking en complete projecten in
+            woningen, kantoorruimtes en commerciële interieurs.
+          </p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.pagesHeading">Pagina's</h4>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="informatie.html" data-i18n="nav.informatie">Informatie</a>
+          <a href="diensten.html" data-i18n="nav.diensten">Diensten</a>
+          <a href="over-ons.html" data-i18n="nav.overOns">Over ons</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div>
+          <h4 data-i18n="footer.servicesHeading">Waar wij werken</h4>
+          <ul>
+            <li data-i18n="footer.service1">Woningen en villa’s</li>
+            <li data-i18n="footer.service2">Kantoorruimtes en werkplekken</li>
+            <li data-i18n="footer.service3">Restaurants en horecazaken</li>
+            <li data-i18n="footer.service4">Barbershops en salons</li>
+            <li data-i18n="footer.service5">Cafés en commerciële ruimtes</li>
+            <li data-i18n="footer.service6">
+              Overige renovatie- en afwerkingsprojecten
+            </li>
+          </ul>
+        </div>
+        <div class="footer-contact-column">
+          <h4 data-i18n="footer.contactHeading">Contact</h4>
+          <div class="footer-contact-details">
+            <div class="footer-contact-group">
+              <a href="tel:+31630314755">+31 6 30 31 47 55</a>
+              <a href="mailto:contact@akaareno.nl">contact@akaareno.nl</a>
+            </div>
+            <div class="footer-contact-group">
+              <span>Persijnstraat 36</span>
+              <span>2678 TL De Lier</span>
+            </div>
+            <div class="footer-contact-group">
+              <span>KVK: 42072246</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom container">
+        <span data-i18n="footer.copy"
+          >© 2026 Akaareno. Alle rechten voorbehouden.</span
+        >
+        <a href="#top" class="back-to-top" data-i18n="footer.backToTop"
+          >Naar boven</a
+        >
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

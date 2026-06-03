@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Neem contact op met Akaareno aan Persijnstraat 36 in De Lier. Elke dag telefonisch bereikbaar van 10:00 tot 22:00. Kennismaking binnen 2 dagen mogelijk."
+    />
+    <title>Contact | Akaareno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Marcellus&family=Montserrat:wght@500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <header class="site-header" id="top">
+      <nav class="navbar container">
+        <div class="nav-start">
+          <a href="index.html" class="logo" aria-label="Akaareno homepage">
+            <div class="logo-mark">
+              <img
+                src="ChatGPT Image 2 jun 2026, 11_45_30.png"
+                alt="Akaareno logo"
+              />
+            </div>
+            <span class="logo-text">AKAARENO</span>
+          </a>
+          <div class="language-selector">
+            <button
+              id="languageToggle"
+              class="language-toggle"
+              type="button"
+              aria-label="Taal kiezen"
+              aria-expanded="false"
+              aria-controls="languageMenu"
+            >
+              <img id="languageFlag" src="nlflag.svg" alt="Nederlands" />
+            </button>
+            <div id="languageMenu" class="language-menu" role="menu" aria-label="Taal kiezen">
+              <button type="button" class="language-option" data-lang="nl" role="menuitem">
+                <img src="nlflag.svg" alt="" />
+                <span>Nederlands</span>
+              </button>
+              <button type="button" class="language-option" data-lang="en" role="menuitem">
+                <img src="uk.svg" alt="" />
+                <span>English</span>
+              </button>
+              <button type="button" class="language-option" data-lang="fr" role="menuitem">
+                <img src="fransflag.jpg" alt="" />
+                <span>Français</span>
+              </button>
+              <button type="button" class="language-option" data-lang="de" role="menuitem">
+                <img src="duitsflag.svg" alt="" />
+                <span>Deutsch</span>
+              </button>
+              <button type="button" class="language-option" data-lang="ar" role="menuitem">
+                <img src="arabische taal.png" alt="" />
+                <span>العربية</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <button
+          class="menu-toggle"
+          aria-label="Menu openen"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li>
+            <a href="informatie.html" data-i18n="nav.informatie">Informatie</a>
+          </li>
+          <li><a href="diensten.html" data-i18n="nav.diensten">Diensten</a></li>
+          <li><a href="over-ons.html" data-i18n="nav.overOns">Over ons</a></li>
+          <li>
+            <a
+              href="contact.html"
+              class="nav-cta active"
+              data-i18n="nav.contact"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero contact-hero">
+        <div class="hero-overlay"></div>
+        <div class="container page-hero-content reveal">
+          <p class="eyebrow" data-i18n="contact.hero.eyebrow">Contact</p>
+          <h1 data-i18n="contact.hero.title">
+            Leg uw project kort uit. Dan weten we meteen waar we over praten.
+          </h1>
+          <p data-i18n="contact.hero.text">
+            Laat uw gegevens achter of bel direct. Akaareno is elke dag
+            telefonisch bereikbaar van 10:00 tot 22:00.
+          </p>
+        </div>
+      </section>
+
+      <section class="section container contact-layout">
+        <div class="contact-panel reveal">
+          <p class="eyebrow" data-i18n="contact.panel.eyebrow">
+            Aanvraagformulier
+          </p>
+          <h2 data-i18n="contact.panel.title">Stuur uw projectgegevens</h2>
+          <p data-i18n="contact.panel.text">
+            Vul het formulier in. Een kennismakingsgesprek is binnen 2 dagen
+            mogelijk.
+          </p>
+
+          <form
+            class="contact-form"
+            id="contactForm"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+          >
+            <input
+              type="hidden"
+              name="access_key"
+              value="3ea4f3e4-cdb8-4851-8d46-c8699de864b6"
+            />
+            <input
+              type="hidden"
+              name="subject"
+              data-i18n-value="contact.subject"
+              value="Nieuwe aanvraag via Akaareno website"
+            />
+            <input
+              type="hidden"
+              name="from_name"
+              value="Akaareno Contactformulier"
+            />
+            <input
+              type="checkbox"
+              name="botcheck"
+              class="hidden"
+              tabindex="-1"
+              autocomplete="off"
+            />
+
+            <div class="form-row">
+              <label for="naam" data-i18n="contact.form.name.label">Naam</label>
+              <input
+                type="text"
+                id="naam"
+                name="Naam"
+                data-i18n-placeholder="contact.form.name.placeholder"
+                placeholder="Uw naam"
+                required
+              />
+            </div>
+
+            <div class="form-row two-fields">
+              <div>
+                <label for="telefoon" data-i18n="contact.form.phone.label"
+                  >Telefoonnummer</label
+                >
+                <input
+                  type="tel"
+                  id="telefoon"
+                  name="Telefoonnummer"
+                  data-i18n-placeholder="contact.form.phone.placeholder"
+                  placeholder="06 12 34 56 78"
+                  required
+                />
+              </div>
+              <div>
+                <label for="email" data-i18n="contact.form.email.label"
+                  >E-mailadres</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  data-i18n-placeholder="contact.form.email.placeholder"
+                  placeholder="uw@email.nl"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row two-fields">
+              <div>
+                <label for="woonplaats" data-i18n="contact.form.city.label"
+                  >Woonplaats</label
+                >
+                <input
+                  type="text"
+                  id="woonplaats"
+                  name="Woonplaats"
+                  data-i18n-placeholder="contact.form.city.placeholder"
+                  placeholder="Bijvoorbeeld: Amsterdam"
+                  required
+                />
+              </div>
+              <div>
+                <label for="start" data-i18n="contact.form.start.label"
+                  >Gewenste start</label
+                >
+                <select id="start" name="Gewenste startdatum" required>
+                  <option value="" data-i18n="contact.form.start.prompt">
+                    Kies een uitvoerdatum
+                  </option>
+                  <option
+                    value="Vanaf 2 weken"
+                    data-i18n="contact.form.start.option2w"
+                  >
+                    Vanaf 2 weken
+                  </option>
+                  <option
+                    value="Vanaf 3 weken"
+                    data-i18n="contact.form.start.option3w"
+                  >
+                    Vanaf 3 weken
+                  </option>
+                  <option
+                    value="Vanaf 4 weken"
+                    data-i18n="contact.form.start.option4w"
+                  >
+                    Vanaf 4 weken
+                  </option>
+                  <option
+                    value="Nog niet bekend"
+                    data-i18n="contact.form.start.optionUnknown"
+                  >
+                    Nog niet bekend
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="typeKlus" data-i18n="contact.form.type.label"
+                >Type klus</label
+              >
+              <select id="typeKlus" name="Type klus" required>
+                <option value="" data-i18n="contact.form.type.prompt">
+                  Kies een type klus
+                </option>
+                <option
+                  value="Complete woning"
+                  data-i18n="contact.form.type.optionComplete"
+                >
+                  Complete woning
+                </option>
+                <option
+                  value="Huisdesign"
+                  data-i18n="contact.form.type.optionDesign"
+                >
+                  Huisdesign
+                </option>
+                <option
+                  value="Kantoorruimte"
+                  data-i18n="contact.form.type.optionOffice"
+                >
+                  Kantoorruimte
+                </option>
+                <option
+                  value="Marmer"
+                  data-i18n="contact.form.type.optionMarble"
+                >
+                  Marmer
+                </option>
+                <option value="Tuin" data-i18n="contact.form.type.optionGarden">
+                  Tuin
+                </option>
+                <option
+                  value="Schilderwerk"
+                  data-i18n="contact.form.type.optionPaint"
+                >
+                  Schilderwerk
+                </option>
+                <option
+                  value="Renovatie"
+                  data-i18n="contact.form.type.optionRenovation"
+                >
+                  Renovatie
+                </option>
+                <option
+                  value="Vloerverwarming"
+                  data-i18n="contact.form.type.optionHeating"
+                >
+                  Vloerverwarming
+                </option>
+                <option
+                  value="Loodgieterswerk"
+                  data-i18n="contact.form.type.optionPlumbing"
+                >
+                  Loodgieterswerk
+                </option>
+                <option
+                  value="Anders"
+                  data-i18n="contact.form.type.optionOther"
+                >
+                  Anders
+                </option>
+              </select>
+            </div>
+
+            <div class="form-row other-job-field" id="otherJobField">
+              <label for="anders" data-i18n="contact.form.other.label"
+                >Anders, namelijk</label
+              >
+              <input
+                type="text"
+                id="anders"
+                name="Anders namelijk"
+                data-i18n-placeholder="contact.form.other.placeholder"
+                placeholder="Typ hier uw klus"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="bericht" data-i18n="contact.form.message.label"
+                >Korte omschrijving</label
+              >
+              <textarea
+                id="bericht"
+                name="Bericht"
+                rows="5"
+                data-i18n-placeholder="contact.form.message.placeholder"
+                placeholder="Vertel kort wat er moet gebeuren"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary form-button"
+              data-i18n="contact.form.submit"
+            >
+              Versturen
+            </button>
+            <p class="form-message" id="formMessage" role="status"></p>
+          </form>
+        </div>
+
+        <aside class="contact-sidebar reveal">
+          <div class="contact-box">
+            <span data-i18n="contact.sidebar.contact.label">Contact</span>
+            <a href="tel:+31630314755">06 30 31 47 55</a>
+            <p data-i18n="contact.sidebar.contact.text">
+              Elke dag telefonisch bereikbaar van 10:00 tot 22:00.
+            </p>
+          </div>
+          <div class="contact-box">
+            <span data-i18n="contact.sidebar.email.label">E-mail</span>
+            <a href="mailto:contact@akaareno.nl">contact@akaareno.nl</a>
+            <p data-i18n="contact.sidebar.email.text">
+              Voor projectgegevens, vragen of het plannen van een kennismaking.
+            </p>
+          </div>
+          <div class="contact-box">
+            <span data-i18n="contact.sidebar.company.label"
+              >Bedrijfsgegevens</span
+            >
+            <strong>KVK: 42072246</strong>
+            <p data-i18n="contact.sidebar.company.text">
+              Contactpersoon: Omar Akkari
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo">Akaareno</a>
+          <p data-i18n="footer.brandText">
+            Aannemersbedrijf voor renovatie, afwerking en complete projecten in
+            woningen, kantoorruimtes en commerciële interieurs.
+          </p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.pagesHeading">Pagina's</h4>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="informatie.html" data-i18n="nav.informatie">Informatie</a>
+          <a href="diensten.html" data-i18n="nav.diensten">Diensten</a>
+          <a href="over-ons.html" data-i18n="nav.overOns">Over ons</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div>
+          <h4 data-i18n="footer.servicesHeading">Waar wij werken</h4>
+          <ul>
+            <li data-i18n="footer.service1">Woningen en villa’s</li>
+            <li data-i18n="footer.service2">Kantoorruimtes en werkplekken</li>
+            <li data-i18n="footer.service3">Restaurants en horecazaken</li>
+            <li data-i18n="footer.service4">Barbershops en salons</li>
+            <li data-i18n="footer.service5">Cafés en commerciële ruimtes</li>
+            <li data-i18n="footer.service6">
+              Overige renovatie- en afwerkingsprojecten
+            </li>
+          </ul>
+        </div>
+        <div class="footer-contact-column">
+          <h4 data-i18n="footer.contactHeading">Contact</h4>
+          <div class="footer-contact-details">
+            <div class="footer-contact-group">
+              <a href="tel:+31630314755">+31 6 30 31 47 55</a>
+              <a href="mailto:contact@akaareno.nl">contact@akaareno.nl</a>
+            </div>
+            <div class="footer-contact-group">
+              <span>Persijnstraat 36</span>
+              <span>2678 TL De Lier</span>
+            </div>
+            <div class="footer-contact-group">
+              <span>KVK: 42072246</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom container">
+        <span data-i18n="footer.copy"
+          >© 2026 Akaareno. Alle rechten voorbehouden.</span
+        >
+        <a href="#top" class="back-to-top" data-i18n="footer.backToTop"
+          >Naar boven</a
+        >
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
